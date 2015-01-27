@@ -1,0 +1,3 @@
+![django logo](http://www.prosoft-it.pl/assets/img/technology/framework/django.png)
+#Django Project
+The goal of this project is to create a dashboard that allows users and administrators to see graphically represented data from a mobile learning app. This web application will allow users to upload a csv produced by the mobile app. The csv will be parsed into a database containing data from all user uploaded files. The users will then be able to look at graphs displaying their scores and progress. Administrators will also have the ability to look at graphical data on the mobile app usage.
